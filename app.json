@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "walksafe",
+    "slug": "walksafe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.walksafe.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "WalkSafe uses your location to show nearby wildlife alerts and share it only during your chosen safety actions."
+      }
+    },
+    "android": {
+      "package": "com.walksafe.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#005E74",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-status-bar"
+    ]
+  }
+}
